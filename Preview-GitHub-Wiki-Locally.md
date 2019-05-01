@@ -46,16 +46,10 @@ A complete reference on GitHub wikilink-style tags is available in the [gollum w
 
 #### PlantUML
 
-First, create a `config.rb` file in the wiki repo, with the following contents:
+When running gollum locally, enabling PlantUML works by passing the URL of the server as a command-line option:  
+`gollum --plantuml-url "https://www.plantuml.com/plantuml/png"` [Using a config.rb file](https://github.com/gollum/gollum/wiki/Custom-PlantUML-Server#configuring-a-plantuml-server) does not seem to work, either with SSL (https) or without (http).
 
-```ruby
-wiki_options = {
-  :plantuml_url => "https://www.plantuml.com/plantuml/png"
-}
-```
-Note: Change the end of the URL from `png` to `svg` or `txt` (ascii) to change the output format.
-
-Then create some UML diagrams in wiki pages.
+Note: Replace `png` with `svg` or `txt` (ascii) to change the output format.
 
 Source:
 
