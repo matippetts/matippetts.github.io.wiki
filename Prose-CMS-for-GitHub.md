@@ -1,6 +1,7 @@
-Prose is a headless CMS web-app for editing files in GitHub repositories. 
+[Prose](https://prose.io) is a headless CMS web-app for editing files in GitHub repositories.
 
-Features: 
+## Features
+
 - Projects browser
 - Files browser
   - Support for switching branches
@@ -10,10 +11,10 @@ Features:
   - Preview mode
   - Metadata (front-matter) editor
 
-The Markdown metadata editor can be customized with forms for editing metadata. Different forms can be configured  based on the file location. The following form controls are supported:
+The Markdown editor can be [customized](https://github.com/prose/prose/wiki/Prose-Configuration) with forms for editing metadata. Different forms can be configured based on the file location. The following form controls are supported:
 - Text
 - Textarea
-- Select & Multiselect
+- Select & Multiselect (dropdown lists)
 - Hidden
 - Number
 - Button (toggle)

@@ -1,5 +1,3 @@
-# Aerobatic <!-- omit in toc -->
-
 [Aerobatic](https://www.aerobatic.com/) is a static hosting platform and CDN provider
 
 - [Pricing](#pricing)

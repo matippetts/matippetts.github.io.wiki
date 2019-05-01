@@ -1,5 +1,3 @@
-# AWS Amplify Console <!-- omit in toc -->
-
 [AWS Amplify Console](https://aws.amazon.com/amplify/console/) provides a build server, hosting platform and CDN. Sources can come from repositories on GitHub, GitLabs, BitBucket, or AWS CodeCommit.
 
 - [Pricing](#pricing)

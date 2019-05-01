@@ -2,6 +2,6 @@
   
 - [[Jekyll content authoring options | Jekyll-content-authoring-options]]
   
-- [[Workflows for GitHub Pages | GitHub-Pages-Workflows]]
+- [[Workflows for GitHub Pages | GitHub-Pages-workflows]]
 
-- [[Developing a GitHub project wiki locally | Preview-GitHub-Wiki-Locally]]
+- [[Developing a GitHub project wiki locally | Develop-a-GitHub-project-wiki-locally]]

@@ -1,5 +1,3 @@
-# GitHub Pages
-
 <table>
   <tr><th>Pros:</th><th>Cons:</th></tr>
   <tr>

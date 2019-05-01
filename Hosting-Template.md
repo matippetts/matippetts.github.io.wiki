@@ -1,5 +1,3 @@
-# Title <!-- omit in toc -->
-
 Link and blurb.
 
 TOC

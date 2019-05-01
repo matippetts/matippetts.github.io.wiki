@@ -1,7 +1,4 @@
-- TOC
-{:toc}
-
-# Working with Jekyll themes in GitHub Pages sites
+GitHub uses Jekyll themes, with some restrictions.
 
 ## Gem-based theme selection
 

@@ -1,8 +1,8 @@
-# Preview a GitHub project wiki locally
-
 Based on [this Gist](https://gist.github.com/suewonjp/7493de784f4a88c63d1810031609ee35), [this guide](https://help.github.com/en/articles/adding-or-editing-wiki-pages), and [the gollum wiki](https://github.com/gollum/gollum/wiki)
 
 ## Installing & running gollum
+
+The Wiki engine used by GitHub is [gollum](https://github.com/gollum/gollum).
 
 Install:  
 `sudo gem install gollum`
