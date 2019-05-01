@@ -27,16 +27,76 @@ Note: **Changes must be committed to Git before they will show up in the preview
 - "wikilink" piped link markup, according to [GitHub](https://help.github.com/en/articles/editing-wiki-content#adding-links):  
   `[[Link Text|name-of-wiki-page]]` **WORKS:** [[go home|Home]]
 
+A complete reference on GitHub wikilink-style tags is available in the [gollum wiki](https://github.com/gollum/gollum/wiki#tags).
+
+### Regular files
+
+- The page title is derived from the filename, _sans_ filetype extension.
+- File-naming:
+  - follows the kebab-case convention
+  - respects capitalization
+  
 ### Special files
 
 - `_Sidebar.md`
 - `_Header.md`
 - `_Footer.md`
 
-### Regular files
+### Diagrams
 
-  - File-naming follows the kebab-case convention, and respects capitalization.
-  - The page title is derived from the file-name.
+#### PlantUML
+
+First, create a `config.rb` file in the wiki repo, with the following contents:
+
+```ruby
+wiki_options = {
+  :plantuml_url => "https://www.plantuml.com/plantuml/png"
+}
+```
+Note: Change the end of the URL from `png` to `svg` or `txt` (ascii) to change the output format.
+
+Then create some UML diagrams in wiki pages.
+
+Source:
+
+```
+@startuml
+Alice -> Bob: Authentication Request
+Bob --> Alice: Authentication Response
+Alice -> Bob: Another authentication Request
+Alice <-- Bob: another authentication Response
+@enduml
+```
+
+Result:
+
+@startuml
+Alice -> Bob: Authentication Request
+Bob --> Alice: Authentication Response
+Alice -> Bob: Another authentication Request
+Alice <-- Bob: another authentication Response
+@enduml
+
+#### [WebSequenceDiagrams](https://www.websequencediagrams.com/)
+
+[Syntax help](https://www.websequencediagrams.com/examples.html)
+
+Source:
+
+```
+{{{{{{ blue-modern
+    alice->bob: Test
+    bob->alice: Test response
+}}}}}}
+```
+
+Result:
+
+{{{{{{ blue-modern
+    alice->bob: Test
+    bob->alice: Test response
+}}}}}}
+
 
 ### [Supported markup](https://github.com/github/markup#markups) languages
 
