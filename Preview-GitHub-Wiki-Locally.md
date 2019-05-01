@@ -1,0 +1,53 @@
+# Preview a GitHub project wiki locally
+
+Based on [this Gist](https://gist.github.com/suewonjp/7493de784f4a88c63d1810031609ee35), [this guide](https://help.github.com/en/articles/adding-or-editing-wiki-pages), and [the gollum wiki](https://github.com/gollum/gollum/wiki)
+
+## Installing & running gollum
+
+Install:  
+`sudo gem install gollum`
+
+Run:  
+`cd ${wiki-repo}; gollum`
+
+View: [http://localhost:4567](http://localhost:4567)
+
+Note: **Changes to source files must be committed to Git before they will show up in the preview**
+
+## Clone the wiki repo
+
+`git clone https://github.com/{account}{repository}.wiki.git`
+
+Note: You can create multiple feature/pull-request branches in the usual way. However, **only the `master` branch is visible in the wiki website.**
+
+## Authoring content
+
+### Links
+
+- "wikilink" piped link markup, according to [MediaWiki](https://www.mediawiki.org/wiki/Help:Links):  
+  [[File Title|displayed label]]
+- "wikilink" piped link markup, according to [GitHub](https://help.github.com/en/articles/editing-wiki-content#adding-links):  
+  [[Link Text|name-of-wiki-page]]
+
+### Special files
+
+- `_Sidebar.md`
+- `_Header.md`
+- `_Footer.md`
+
+### Regular files
+
+  - File-naming follows the kebab-case convention, and respects capitalization.
+  - The page title is derived from the file-name.
+
+### [Supported markup](https://github.com/github/markup#markups) languages
+
+-   [.markdown, .mdown, .mkdn, .md](http://daringfireball.net/projects/markdown/) -- `gem install commonmarker` (<https://github.com/gjtorikian/commonmarker>)
+-   [.textile](https://www.promptworks.com/textile) -- `gem install RedCloth` (<https://github.com/jgarber/redcloth>)
+-   [.rdoc](https://ruby.github.io/rdoc/) -- `gem install rdoc -v 3.6.1`
+-   [.org](http://orgmode.org/) -- `gem install org-ruby` (<https://github.com/wallyqs/org-ruby>)
+-   [.creole](http://wikicreole.org/) -- `gem install creole` (<https://github.com/larsch/creole>)
+-   [.mediawiki, .wiki](http://www.mediawiki.org/wiki/Help:Formatting) -- `gem install wikicloth` (<https://github.com/nricciar/wikicloth>)
+-   [.rst](http://docutils.sourceforge.net/rst.html) -- `pip install docutils`
+-   [.asciidoc, .adoc, .asc](http://asciidoc.org/) -- `gem install asciidoctor` ([http://asciidoctor.org](http://asciidoctor.org/))
+-   [.pod](http://search.cpan.org/dist/perl/pod/perlpod.pod) -- `Pod::Simple::XHTML` comes with Perl >= 5.10. Lower versions should install Pod::Simple from CPAN.
