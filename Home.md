@@ -1,9 +1,7 @@
-Welcome to the [matippetts.github.io](https://github.com/matippetts/matippetts.github.io/wiki) wiki!
-
-- [[Hosting options|Hosting-options]]
+- [[Hosting options | Hosting-options]]
   
-- [[Authoring options|Content-Authoring-options]]
+- [[Authoring options | Content-Authoring-options]]
   
-- [[GitHub-Pages-Workflows]]
+- [[Workflows for GitHub Pages | GitHub-Pages-Workflows]]
 
-- [[Preview-GitHub-Wiki-Locally]]
+- [[Developing a GitHub project wiki locally | Preview-GitHub-Wiki-Locally]]
