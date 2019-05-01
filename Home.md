@@ -4,4 +4,4 @@
   
 - [[Workflows for GitHub Pages | GitHub-Pages-workflows]]
 
-- [[Developing a GitHub project wiki locally | Develop-a-GitHub-project-wiki-locally]]
+- [[Developing a GitHub project wiki locally | Develop-a-GitHub-wiki-locally]]
