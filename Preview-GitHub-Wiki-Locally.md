@@ -12,22 +12,20 @@ Run:
 
 View: [http://localhost:4567](http://localhost:4567)
 
-Note: **Changes to source files must be committed to Git before they will show up in the preview**
-
 ## Clone the wiki repo
 
 `git clone https://github.com/{account}{repository}.wiki.git`
 
-Note: You can create multiple feature/pull-request branches in the usual way. However, **only the `master` branch is visible in the wiki website.**
-
 ## Authoring content
+
+Note: **Changes must be committed to Git before they will show up in the preview website.** Also, you can create multiple branches in the usual way. However, **only the `master` branch is visible to the wiki website.** So using feature development branches doesn't really work without merging to `master` first and being prepared to issue lots of `git revert HEAD` commands.
 
 ### Links
 
 - "wikilink" piped link markup, according to [MediaWiki](https://www.mediawiki.org/wiki/Help:Links):  
-  [[File Title|displayed label]]
+  `[[File Title|displayed label]]` **DOES NOT WORK:** [[Home|go home]]
 - "wikilink" piped link markup, according to [GitHub](https://help.github.com/en/articles/editing-wiki-content#adding-links):  
-  [[Link Text|name-of-wiki-page]]
+  `[[Link Text|name-of-wiki-page]]` **WORKS:** [[go home|Home]]
 
 ### Special files
 
