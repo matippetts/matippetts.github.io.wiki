@@ -1,6 +1,6 @@
 - [[Jekyll site hosting options | Jekyll-hosting-options]]
   
-- [[Jekyll content authoring options | Jekyll-authoring-options]]
+- [[Jekyll content authoring options | Jekyll-content-authoring-options]]
   
 - [[Workflows for GitHub Pages | GitHub-Pages-Workflows]]
 
