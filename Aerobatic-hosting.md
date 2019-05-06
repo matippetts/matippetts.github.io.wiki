@@ -14,7 +14,6 @@
 | Org  | $150 per domain | up to 50 subdomains     |                |
 
 ## Supported technologies
-Technologies
 
 - HTML5
 - Jekyll
